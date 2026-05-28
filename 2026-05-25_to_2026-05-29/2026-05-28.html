@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-05-28 GitHub AI Agent 日报</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f3f6fb;
+      --card: #ffffff;
+      --text: #162033;
+      --muted: #5f6f86;
+      --accent: #0f62fe;
+      --border: #d9e2f1;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Noto Sans SC", sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 42%, #f7fafc 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    header {
+      margin-bottom: 32px;
+      padding: 28px 32px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(217, 226, 241, 0.9);
+      border-radius: 24px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 18px 40px rgba(40, 67, 108, 0.08);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 34px;
+      line-height: 1.2;
+    }
+
+    .summary,
+    .methodology {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .methodology {
+      margin-top: 10px;
+    }
+
+    .project-list {
+      display: grid;
+      gap: 20px;
+    }
+
+    article {
+      padding: 24px 26px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 14px 30px rgba(36, 54, 91, 0.06);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 24px;
+      line-height: 1.3;
+    }
+
+    .description {
+      margin: 0 0 14px;
+      font-size: 16px;
+    }
+
+    dl {
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      gap: 8px 12px;
+      margin: 0;
+    }
+
+    dt {
+      font-weight: 700;
+      color: #20304d;
+    }
+
+    dd {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 720px) {
+      main {
+        padding: 28px 14px 40px;
+      }
+
+      header,
+      article {
+        padding: 20px 18px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      dl {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>2026-05-28 GitHub AI Agent / AI 编程项目日报</h1>
+    <p class="summary">收录 10 个与 AI agents、AI 编程、Claude Code / Gemini CLI 工作流相关的 GitHub 项目，覆盖今日 Trending 热门仓库与 GitHub Topics 热门发现。</p>
+    <p class="methodology">排序口径：优先按 GitHub Trending 页面可见的今日热度信号排序；若 Trending 中高相关项目不足，则用 GitHub Topics 中按 Most stars 展示的热门项目补位，并放在 Trending 项目之后。</p>
+  </header>
+
+  <section class="project-list">
+    <article data-repo-url="https://github.com/Lum1104/Understand-Anything">
+      <h2>1. Understand-Anything</h2>
+      <p class="description">一个把任意 GitHub 仓库、代码文件、数据和文档转成可问答知识上下文的 AI 理解与检索工具。</p>
+      <dl>
+        <dt>项目链接</dt>
+        <dd><a href="https://github.com/Lum1104/Understand-Anything">https://github.com/Lum1104/Understand-Anything</a></dd>
+        <dt>功能 / 用例</dt>
+        <dd>面向代码库阅读、技术调研、仓库问答和上下文构建，适合 agent 在执行编码任务前快速补全项目语义。</dd>
+        <dt>主要语言</dt>
+        <dd>TypeScript</dd>
+        <dt>热度信号</dt>
+        <dd>GitHub Trending，今日约 +4,465 stars。</dd>
+        <dt>相关性</dt>
+        <dd>它直接解决 AI agent 在代码理解阶段的上下文获取问题，是“让 agent 先看懂再改代码”的核心基础设施。</dd>
+      </dl>
+    </article>
+
+    <article data-repo-url="https://github.com/Leonxlnx/taste-skill">
+      <h2>2. taste-skill</h2>
+      <p class="description">为 Claude Code 提供设计品味与界面评审能力的技能集合，帮助生成更有完成度的前端与交互结果。</p>
+      <dl>
+        <dt>项目链接</dt>
+        <dd><a href="https://github.com/Leonxlnx/taste-skill">https://github.com/Leonxlnx/taste-skill</a></dd>
+        <dt>功能 / 用例</dt>
+        <dd>作为 Claude Code 技能包使用，约束 agent 的视觉设计、界面审美和交付质量。</dd>
+        <dt>主要语言</dt>
+        <dd>Markdown</dd>
+        <dt>热度信号</dt>
+        <dd>GitHub Trending，今日约 +2,715 stars。</dd>
+        <dt>相关性</dt>
+        <dd>它体现了“技能化编程 agent”的趋势，用规则和提示资产直接提升 AI 编程产出的可用性。</dd>
+      </dl>
+    </article>
+
+    <article data-repo-url="https://github.com/affaan-m/ECC">
+      <h2>3. ECC</h2>
+      <p class="description">一个面向 Claude Code 的工程能力增强包，聚焦更稳定的上下文管理、约束执行与编码工作流控制。</p>
+      <dl>
+        <dt>项目链接</dt>
+        <dd><a href="https://github.com/affaan-m/ECC">https://github.com/affaan-m/ECC</a></dd>
+        <dt>功能 / 用例</dt>
+        <dd>为 Claude Code 增加更工程化的执行规范，适合复杂仓库中的 agent 协作、结构化输出和长期任务推进。</dd>
+        <dt>主要语言</dt>
+        <dd>Markdown</dd>
+        <dt>热度信号</dt>
+        <dd>GitHub Trending，今日约 +2,062 stars。</dd>
+        <dt>相关性</dt>
+        <dd>它属于 AI 编程助手“能力补丁”类项目，直接面向 agent 的执行质量和软件工程纪律。</dd>
+      </dl>
+    </article>
+
+    <article data-repo-url="https://github.com/obra/superpowers">
+      <h2>4. superpowers</h2>
+      <p class="description">一个给 Claude Code 增加 TDD、调试、规划、验证等工程技能的系统化技能框架。</p>
+      <dl>
+        <dt>项目链接</dt>
+        <dd><a href="https://github.com/obra/superpowers">https://github.com/obra/superpowers</a></dd>
+        <dt>功能 / 用例</dt>
+        <dd>通过技能文件和工作流约束，让编程 agent 在实现、调试、评审和验收阶段更接近资深工程师的行为模式。</dd>
+        <dt>主要语言</dt>
+        <dd>Markdown</dd>
+        <dt>热度信号</dt>
+        <dd>GitHub Trending，今日约 +1,511 stars。</dd>
+        <dt>相关性</dt>
+        <dd>这是典型的 AI 编程流程层项目，关注的不是模型本身，而是 agent 如何可靠地完成软件开发闭环。</dd>
+      </dl>
+    </article>
+
+    <article data-repo-url="https://github.com/mukul975/Anthropic-Cybersecurity-Skills">
+      <h2>5. Anthropic-Cybersecurity-Skills</h2>
+      <p class="description">为 Claude Code 准备的一组网络安全与攻防分析技能，强调在安全场景下的 agent 能力扩展。</p>
+      <dl>
+        <dt>项目链接</dt>
+        <dd><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills">https://github.com/mukul975/Anthropic-Cybersecurity-Skills</a></dd>
+        <dt>功能 / 用例</dt>
+        <dd>可用于安全审计、漏洞分析、红蓝对抗学习以及安全研究相关的 agent 工作流。</dd>
+        <dt>主要语言</dt>
+        <dd>Markdown</dd>
+        <dt>热度信号</dt>
+        <dd>GitHub Trending，今日约 +886 stars。</dd>
+        <dt>相关性</dt>
+        <dd>它展示了垂直领域技能包如何把通用编程 agent 变成面向安全工程的专业助手。</dd>
+      </dl>
+    </article>
+
+    <article data-repo-url="https://github.com/anthropics/knowledge-work-plugins">
+      <h2>6. knowledge-work-plugins</h2>
+      <p class="description">面向 Claude Code 的知识工作插件集合，用于增强研究、分析、整理与生产效率类任务。</p>
+      <dl>
+        <dt>项目链接</dt>
+        <dd><a href="https://github.com/anthropics/knowledge-work-plugins">https://github.com/anthropics/knowledge-work-plugins</a></dd>
+        <dt>功能 / 用例</dt>
+        <dd>为 Claude Code 增加插件式扩展能力，适合需要长期上下文、外部知识和任务分解的 agent 场景。</dd>
+        <dt>主要语言</dt>
+        <dd>TypeScript</dd>
+        <dt>热度信号</dt>
+        <dd>GitHub Trending，今日约 +695 stars。</dd>
+        <dt>相关性</dt>
+        <dd>插件机制是 agent 可扩展性的关键组成部分，这类项目决定了 AI 编程助手能否连接更多真实工作流。</dd>
+      </dl>
+    </article>
+
+    <article data-repo-url="https://github.com/Chachamaru127/claude-code-harness">
+      <h2>7. claude-code-harness</h2>
+      <p class="description">一个用于测试和编排 Claude Code 行为的轻量级 harness，便于稳定复现 agent 任务与评估结果。</p>
+      <dl>
+        <dt>项目链接</dt>
+        <dd><a href="https://github.com/Chachamaru127/claude-code-harness">https://github.com/Chachamaru127/claude-code-harness</a></dd>
+        <dt>功能 / 用例</dt>
+        <dd>适合做 agent 基准测试、工作流回放、实验对比和自动化验证。</dd>
+        <dt>主要语言</dt>
+        <dd>Python</dd>
+        <dt>热度信号</dt>
+        <dd>GitHub Trending，今日约 +87 stars。</dd>
+        <dt>相关性</dt>
+        <dd>随着 AI 编程工具进入工程团队，围绕 agent 可测试性、可重复性和评估的工具链会持续升温。</dd>
+      </dl>
+    </article>
+
+    <article data-repo-url="https://github.com/google-gemini/gemini-cli">
+      <h2>8. gemini-cli</h2>
+      <p class="description">Google 官方的开源 Gemini 命令行 AI agent，可用于代码生成、仓库操作、研究和终端自动化。</p>
+      <dl>
+        <dt>项目链接</dt>
+        <dd><a href="https://github.com/google-gemini/gemini-cli">https://github.com/google-gemini/gemini-cli</a></dd>
+        <dt>功能 / 用例</dt>
+        <dd>提供终端中的多步任务执行、代码修改、文档处理与开发协作能力，是 AI 编程 agent 的代表性产品。</dd>
+        <dt>主要语言</dt>
+        <dd>TypeScript</dd>
+        <dt>热度信号</dt>
+        <dd>GitHub Topics: ai-agents，Most stars 约 105k。</dd>
+        <dt>相关性</dt>
+        <dd>它是当前开源 AI 编程 agent 赛道的头部项目之一，反映了 CLI agent 正在成为开发者主流入口。</dd>
+      </dl>
+    </article>
+
+    <article data-repo-url="https://github.com/daytonaio/daytona">
+      <h2>9. daytona</h2>
+      <p class="description">一个为 AI agents 提供安全、可隔离开发运行时与工作空间基础设施的平台。</p>
+      <dl>
+        <dt>项目链接</dt>
+        <dd><a href="https://github.com/daytonaio/daytona">https://github.com/daytonaio/daytona</a></dd>
+        <dt>功能 / 用例</dt>
+        <dd>用于给 agent 动态分配开发环境、隔离执行代码、连接仓库和运行自动化任务。</dd>
+        <dt>主要语言</dt>
+        <dd>Go</dd>
+        <dt>热度信号</dt>
+        <dd>GitHub Topics: ai-agents，Most stars 约 72.5k。</dd>
+        <dt>相关性</dt>
+        <dd>AI 编程 agent 最终需要可控执行环境，Daytona 正是这类“agent runtime infrastructure”项目的代表。</dd>
+      </dl>
+    </article>
+
+    <article data-repo-url="https://github.com/bytedance/deer-flow">
+      <h2>10. deer-flow</h2>
+      <p class="description">字节跳动开源的深度研究与多 agent 协同框架，强调自动规划、资料检索与结果汇总。</p>
+      <dl>
+        <dt>项目链接</dt>
+        <dd><a href="https://github.com/bytedance/deer-flow">https://github.com/bytedance/deer-flow</a></dd>
+        <dt>功能 / 用例</dt>
+        <dd>适合构建研究型 agent、信息整合流程和需要多角色协作的复杂任务系统。</dd>
+        <dt>主要语言</dt>
+        <dd>Python</dd>
+        <dt>热度信号</dt>
+        <dd>GitHub Topics: ai-agents，Most stars 约 69.8k。</dd>
+        <dt>相关性</dt>
+        <dd>虽然更偏研究型 agent，但其多 agent 编排能力与 AI 编程自动化的任务拆解模式高度相通。</dd>
+      </dl>
+    </article>
+  </section>
+
+  <footer>
+    数据来源：GitHub Trending 与 GitHub Topics（ai-agents 等发现页）公开展示信息。报告日期按 Asia/Shanghai 记为 2026-05-28。
+  </footer>
+</main>
+</body>
+</html>
