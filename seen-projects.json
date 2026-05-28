@@ -59,6 +59,60 @@
       "firstSeenDate": "2026-05-28",
       "lastSeenDate": "2026-05-28",
       "seenCount": 1
+    },
+    {
+      "repoUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+      "firstSeenDate": "2026-05-28",
+      "lastSeenDate": "2026-05-28",
+      "seenCount": 1
+    },
+    {
+      "repoUrl": "https://github.com/langchain-ai/langchain",
+      "firstSeenDate": "2026-05-28",
+      "lastSeenDate": "2026-05-28",
+      "seenCount": 1
+    },
+    {
+      "repoUrl": "https://github.com/zed-industries/zed",
+      "firstSeenDate": "2026-05-28",
+      "lastSeenDate": "2026-05-28",
+      "seenCount": 1
+    },
+    {
+      "repoUrl": "https://github.com/All-Hands-AI/OpenHands",
+      "firstSeenDate": "2026-05-28",
+      "lastSeenDate": "2026-05-28",
+      "seenCount": 1
+    },
+    {
+      "repoUrl": "https://github.com/FoundationAgents/MetaGPT",
+      "firstSeenDate": "2026-05-28",
+      "lastSeenDate": "2026-05-28",
+      "seenCount": 1
+    },
+    {
+      "repoUrl": "https://github.com/sst/opencode",
+      "firstSeenDate": "2026-05-28",
+      "lastSeenDate": "2026-05-28",
+      "seenCount": 1
+    },
+    {
+      "repoUrl": "https://github.com/cline/cline",
+      "firstSeenDate": "2026-05-28",
+      "lastSeenDate": "2026-05-28",
+      "seenCount": 1
+    },
+    {
+      "repoUrl": "https://github.com/microsoft/autogen",
+      "firstSeenDate": "2026-05-28",
+      "lastSeenDate": "2026-05-28",
+      "seenCount": 1
+    },
+    {
+      "repoUrl": "https://github.com/openai/codex",
+      "firstSeenDate": "2026-05-28",
+      "lastSeenDate": "2026-05-28",
+      "seenCount": 1
     }
   ]
 }

@@ -7,317 +7,307 @@
   <style>
     :root {
       color-scheme: light;
-      --bg: #f3f6fb;
-      --card: #ffffff;
-      --text: #162033;
-      --muted: #5f6f86;
-      --accent: #0f62fe;
-      --border: #d9e2f1;
+      --bg: #f4f6fb;
+      --panel: #ffffff;
+      --line: #d7deea;
+      --text: #172033;
+      --muted: #52607a;
+      --accent: #0b7285;
+      --accent-soft: #e6f4f7;
     }
-
-    * {
-      box-sizing: border-box;
-    }
-
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: "PingFang SC", "Noto Sans SC", sans-serif;
-      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 42%, #f7fafc 100%);
+      font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 45%, #edf7f3 100%);
       color: var(--text);
       line-height: 1.65;
     }
-
     main {
       max-width: 1080px;
       margin: 0 auto;
-      padding: 48px 20px 72px;
+      padding: 40px 20px 56px;
     }
-
     header {
-      margin-bottom: 32px;
-      padding: 28px 32px;
-      background: rgba(255, 255, 255, 0.82);
-      border: 1px solid rgba(217, 226, 241, 0.9);
-      border-radius: 24px;
-      backdrop-filter: blur(14px);
-      box-shadow: 0 18px 40px rgba(40, 67, 108, 0.08);
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: 34px;
-      line-height: 1.2;
-    }
-
-    .summary,
-    .methodology {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .methodology {
-      margin-top: 10px;
-    }
-
-    .project-list {
-      display: grid;
-      gap: 20px;
-    }
-
-    article {
-      padding: 24px 26px;
-      background: var(--card);
-      border: 1px solid var(--border);
+      background: var(--panel);
+      border: 1px solid var(--line);
       border-radius: 20px;
-      box-shadow: 0 14px 30px rgba(36, 54, 91, 0.06);
+      padding: 28px 32px;
+      box-shadow: 0 20px 50px rgba(44, 62, 80, 0.08);
     }
-
-    h2 {
-      margin: 0 0 10px;
-      font-size: 24px;
-      line-height: 1.3;
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      margin-bottom: 12px;
+      font-size: 2rem;
+      letter-spacing: 0.02em;
     }
-
-    .description {
-      margin: 0 0 14px;
-      font-size: 16px;
-    }
-
-    dl {
-      display: grid;
-      grid-template-columns: 128px 1fr;
-      gap: 8px 12px;
-      margin: 0;
-    }
-
-    dt {
-      font-weight: 700;
-      color: #20304d;
-    }
-
-    dd {
-      margin: 0;
+    .meta, .sources {
       color: var(--muted);
+      font-size: 0.96rem;
     }
-
+    section {
+      margin-top: 24px;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-top: 18px;
+      box-shadow: 0 14px 36px rgba(44, 62, 80, 0.06);
+    }
+    article h2 {
+      margin-bottom: 10px;
+      font-size: 1.35rem;
+    }
     a {
       color: var(--accent);
       text-decoration: none;
     }
-
-    a:hover {
-      text-decoration: underline;
+    a:hover { text-decoration: underline; }
+    .description {
+      margin-bottom: 16px;
+      font-size: 1rem;
     }
-
+    dl {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 8px 16px;
+      margin: 0;
+    }
+    dt {
+      font-weight: 700;
+      color: var(--muted);
+    }
+    dd { margin: 0; }
+    .rank {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
     footer {
       margin-top: 28px;
+      padding: 20px 4px 0;
       color: var(--muted);
-      font-size: 14px;
+      font-size: 0.92rem;
     }
-
     @media (max-width: 720px) {
-      main {
-        padding: 28px 14px 40px;
-      }
-
-      header,
-      article {
-        padding: 20px 18px;
-      }
-
-      h1 {
-        font-size: 28px;
-      }
-
-      dl {
-        grid-template-columns: 1fr;
-      }
+      header, article { padding: 20px; }
+      dl { grid-template-columns: 1fr; }
+      dt { margin-top: 6px; }
     }
   </style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>2026-05-28 GitHub AI Agent / AI 编程项目日报</h1>
-    <p class="summary">收录 10 个与 AI agents、AI 编程、Claude Code / Gemini CLI 工作流相关的 GitHub 项目，覆盖今日 Trending 热门仓库与 GitHub Topics 热门发现。</p>
-    <p class="methodology">排序口径：优先按 GitHub Trending 页面可见的今日热度信号排序；若 Trending 中高相关项目不足，则用 GitHub Topics 中按 Most stars 展示的热门项目补位，并放在 Trending 项目之后。</p>
-  </header>
+  <main>
+    <header>
+      <h1>GitHub AI Agent / AI 编程项目日报</h1>
+      <p class="meta">报告日期：2026-05-28｜归档周：2026-05-25_to_2026-05-29｜筛选口径：优先参考 OSS Insight AI Trending 榜单热度排序，并结合 GitHub 仓库页确认项目定位、语言与适用场景。</p>
+      <p class="sources">数据来源：
+        <a href="https://ossinsight.io/trending/ai">OSS Insight AI Trending</a>，
+        <a href="https://github.com/Significant-Gravitas/AutoGPT">GitHub 仓库页</a>，
+        <a href="https://github.com/langchain-ai/langchain">GitHub 仓库页</a>，
+        <a href="https://github.com/zed-industries/zed">GitHub 仓库页</a>，
+        <a href="https://github.com/All-Hands-AI/OpenHands">GitHub 仓库页</a>，
+        <a href="https://github.com/FoundationAgents/MetaGPT">GitHub 仓库页</a>，
+        <a href="https://github.com/sst/opencode">GitHub 仓库页</a>，
+        <a href="https://github.com/google-gemini/gemini-cli">GitHub 仓库页</a>，
+        <a href="https://github.com/cline/cline">GitHub 仓库页</a>，
+        <a href="https://github.com/microsoft/autogen">GitHub 仓库页</a>，
+        <a href="https://github.com/openai/codex">GitHub 仓库页</a>
+      </p>
+    </header>
 
-  <section class="project-list">
-    <article data-repo-url="https://github.com/Lum1104/Understand-Anything">
-      <h2>1. Understand-Anything</h2>
-      <p class="description">一个把任意 GitHub 仓库、代码文件、数据和文档转成可问答知识上下文的 AI 理解与检索工具。</p>
-      <dl>
-        <dt>项目链接</dt>
-        <dd><a href="https://github.com/Lum1104/Understand-Anything">https://github.com/Lum1104/Understand-Anything</a></dd>
-        <dt>功能 / 用例</dt>
-        <dd>面向代码库阅读、技术调研、仓库问答和上下文构建，适合 agent 在执行编码任务前快速补全项目语义。</dd>
-        <dt>主要语言</dt>
-        <dd>TypeScript</dd>
-        <dt>热度信号</dt>
-        <dd>GitHub Trending，今日约 +4,465 stars。</dd>
-        <dt>相关性</dt>
-        <dd>它直接解决 AI agent 在代码理解阶段的上下文获取问题，是“让 agent 先看懂再改代码”的核心基础设施。</dd>
-      </dl>
-    </article>
+    <section>
+      <article data-repo-url="https://github.com/Significant-Gravitas/AutoGPT">
+        <div class="rank">热度排序 #1</div>
+        <h2>AutoGPT</h2>
+        <p class="description">持续运行型通用 AI Agent 平台，强调任务编排、部署与代理生命周期管理。</p>
+        <dl>
+          <dt>仓库链接</dt>
+          <dd><a href="https://github.com/Significant-Gravitas/AutoGPT">https://github.com/Significant-Gravitas/AutoGPT</a></dd>
+          <dt>功能 / 用例</dt>
+          <dd>适合搭建可长期运行的自主代理流程，用于自动化研究、任务执行和多步骤业务流程编排。</dd>
+          <dt>主要语言</dt>
+          <dd>Python</dd>
+          <dt>热度信号</dt>
+          <dd>OSS Insight AI 榜单第 1 名，约 176.2k Stars，近 28 天新增约 3.4k Stars。</dd>
+          <dt>与 AI Agent / AI 编程的相关性</dt>
+          <dd>这是最具代表性的自主代理框架之一，持续影响 AI Agent 产品化和代理执行架构设计。</dd>
+        </dl>
+      </article>
 
-    <article data-repo-url="https://github.com/Leonxlnx/taste-skill">
-      <h2>2. taste-skill</h2>
-      <p class="description">为 Claude Code 提供设计品味与界面评审能力的技能集合，帮助生成更有完成度的前端与交互结果。</p>
-      <dl>
-        <dt>项目链接</dt>
-        <dd><a href="https://github.com/Leonxlnx/taste-skill">https://github.com/Leonxlnx/taste-skill</a></dd>
-        <dt>功能 / 用例</dt>
-        <dd>作为 Claude Code 技能包使用，约束 agent 的视觉设计、界面审美和交付质量。</dd>
-        <dt>主要语言</dt>
-        <dd>Markdown</dd>
-        <dt>热度信号</dt>
-        <dd>GitHub Trending，今日约 +2,715 stars。</dd>
-        <dt>相关性</dt>
-        <dd>它体现了“技能化编程 agent”的趋势，用规则和提示资产直接提升 AI 编程产出的可用性。</dd>
-      </dl>
-    </article>
+      <article data-repo-url="https://github.com/langchain-ai/langchain">
+        <div class="rank">热度排序 #2</div>
+        <h2>LangChain</h2>
+        <p class="description">面向上下文感知与推理应用的 LLM 应用开发框架，是 Agent 工程的基础设施项目。</p>
+        <dl>
+          <dt>仓库链接</dt>
+          <dd><a href="https://github.com/langchain-ai/langchain">https://github.com/langchain-ai/langchain</a></dd>
+          <dt>功能 / 用例</dt>
+          <dd>用于构建工具调用、检索增强、工作流编排和 Agent 记忆系统，常作为 AI 编程产品的底层编排层。</dd>
+          <dt>主要语言</dt>
+          <dd>Python</dd>
+          <dt>热度信号</dt>
+          <dd>OSS Insight AI 榜单第 3 名，约 115.1k Stars，近 28 天新增约 4.7k Stars。</dd>
+          <dt>与 AI Agent / AI 编程的相关性</dt>
+          <dd>大量 AI Agent、代码助手和自动化工作流都建立在 LangChain 的工具链与抽象之上。</dd>
+        </dl>
+      </article>
 
-    <article data-repo-url="https://github.com/affaan-m/ECC">
-      <h2>3. ECC</h2>
-      <p class="description">一个面向 Claude Code 的工程能力增强包，聚焦更稳定的上下文管理、约束执行与编码工作流控制。</p>
-      <dl>
-        <dt>项目链接</dt>
-        <dd><a href="https://github.com/affaan-m/ECC">https://github.com/affaan-m/ECC</a></dd>
-        <dt>功能 / 用例</dt>
-        <dd>为 Claude Code 增加更工程化的执行规范，适合复杂仓库中的 agent 协作、结构化输出和长期任务推进。</dd>
-        <dt>主要语言</dt>
-        <dd>Markdown</dd>
-        <dt>热度信号</dt>
-        <dd>GitHub Trending，今日约 +2,062 stars。</dd>
-        <dt>相关性</dt>
-        <dd>它属于 AI 编程助手“能力补丁”类项目，直接面向 agent 的执行质量和软件工程纪律。</dd>
-      </dl>
-    </article>
+      <article data-repo-url="https://github.com/zed-industries/zed">
+        <div class="rank">热度排序 #3</div>
+        <h2>Zed</h2>
+        <p class="description">高性能协作式代码编辑器，把 AI 能力深度嵌入开发体验和多人协作流程。</p>
+        <dl>
+          <dt>仓库链接</dt>
+          <dd><a href="https://github.com/zed-industries/zed">https://github.com/zed-industries/zed</a></dd>
+          <dt>功能 / 用例</dt>
+          <dd>适合需要原生 AI 辅助编程、多人实时协作和高性能编辑体验的开发团队。</dd>
+          <dt>主要语言</dt>
+          <dd>Rust</dd>
+          <dt>热度信号</dt>
+          <dd>OSS Insight AI 榜单第 8 名，约 62.5k Stars，近 28 天新增约 3.6k Stars。</dd>
+          <dt>与 AI Agent / AI 编程的相关性</dt>
+          <dd>它代表 AI-native 编辑器方向，展示了代码生成、代码解释与协作编辑的深度融合趋势。</dd>
+        </dl>
+      </article>
 
-    <article data-repo-url="https://github.com/obra/superpowers">
-      <h2>4. superpowers</h2>
-      <p class="description">一个给 Claude Code 增加 TDD、调试、规划、验证等工程技能的系统化技能框架。</p>
-      <dl>
-        <dt>项目链接</dt>
-        <dd><a href="https://github.com/obra/superpowers">https://github.com/obra/superpowers</a></dd>
-        <dt>功能 / 用例</dt>
-        <dd>通过技能文件和工作流约束，让编程 agent 在实现、调试、评审和验收阶段更接近资深工程师的行为模式。</dd>
-        <dt>主要语言</dt>
-        <dd>Markdown</dd>
-        <dt>热度信号</dt>
-        <dd>GitHub Trending，今日约 +1,511 stars。</dd>
-        <dt>相关性</dt>
-        <dd>这是典型的 AI 编程流程层项目，关注的不是模型本身，而是 agent 如何可靠地完成软件开发闭环。</dd>
-      </dl>
-    </article>
+      <article data-repo-url="https://github.com/All-Hands-AI/OpenHands">
+        <div class="rank">热度排序 #4</div>
+        <h2>OpenHands</h2>
+        <p class="description">面向软件开发任务的开源代理平台，目标是让 AI 像开发者一样执行真实工程操作。</p>
+        <dl>
+          <dt>仓库链接</dt>
+          <dd><a href="https://github.com/All-Hands-AI/OpenHands">https://github.com/All-Hands-AI/OpenHands</a></dd>
+          <dt>功能 / 用例</dt>
+          <dd>可用于让代理处理修 Bug、修改仓库、运行命令和完成端到端开发任务。</dd>
+          <dt>主要语言</dt>
+          <dd>Python</dd>
+          <dt>热度信号</dt>
+          <dd>OSS Insight AI 榜单第 10 名，约 65.8k Stars，近 28 天新增约 5.3k Stars。</dd>
+          <dt>与 AI Agent / AI 编程的相关性</dt>
+          <dd>这是当前最活跃的软件工程代理项目之一，直接对应“AI 代写代码并操作仓库”的核心场景。</dd>
+        </dl>
+      </article>
 
-    <article data-repo-url="https://github.com/mukul975/Anthropic-Cybersecurity-Skills">
-      <h2>5. Anthropic-Cybersecurity-Skills</h2>
-      <p class="description">为 Claude Code 准备的一组网络安全与攻防分析技能，强调在安全场景下的 agent 能力扩展。</p>
-      <dl>
-        <dt>项目链接</dt>
-        <dd><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills">https://github.com/mukul975/Anthropic-Cybersecurity-Skills</a></dd>
-        <dt>功能 / 用例</dt>
-        <dd>可用于安全审计、漏洞分析、红蓝对抗学习以及安全研究相关的 agent 工作流。</dd>
-        <dt>主要语言</dt>
-        <dd>Markdown</dd>
-        <dt>热度信号</dt>
-        <dd>GitHub Trending，今日约 +886 stars。</dd>
-        <dt>相关性</dt>
-        <dd>它展示了垂直领域技能包如何把通用编程 agent 变成面向安全工程的专业助手。</dd>
-      </dl>
-    </article>
+      <article data-repo-url="https://github.com/FoundationAgents/MetaGPT">
+        <div class="rank">热度排序 #5</div>
+        <h2>MetaGPT</h2>
+        <p class="description">多智能体软件公司框架，把产品、架构、开发、测试等角色映射为协作式 Agent。</p>
+        <dl>
+          <dt>仓库链接</dt>
+          <dd><a href="https://github.com/FoundationAgents/MetaGPT">https://github.com/FoundationAgents/MetaGPT</a></dd>
+          <dt>功能 / 用例</dt>
+          <dd>适合尝试以多角色代理协作方式生成 PRD、设计、代码和测试文档的实验型流程。</dd>
+          <dt>主要语言</dt>
+          <dd>Python</dd>
+          <dt>热度信号</dt>
+          <dd>OSS Insight AI 榜单第 12 名，约 54.7k Stars，近 28 天新增约 1.9k Stars。</dd>
+          <dt>与 AI Agent / AI 编程的相关性</dt>
+          <dd>它把软件工程流程拆解为多 Agent 协同，是多代理编程系统的重要代表实现。</dd>
+        </dl>
+      </article>
 
-    <article data-repo-url="https://github.com/anthropics/knowledge-work-plugins">
-      <h2>6. knowledge-work-plugins</h2>
-      <p class="description">面向 Claude Code 的知识工作插件集合，用于增强研究、分析、整理与生产效率类任务。</p>
-      <dl>
-        <dt>项目链接</dt>
-        <dd><a href="https://github.com/anthropics/knowledge-work-plugins">https://github.com/anthropics/knowledge-work-plugins</a></dd>
-        <dt>功能 / 用例</dt>
-        <dd>为 Claude Code 增加插件式扩展能力，适合需要长期上下文、外部知识和任务分解的 agent 场景。</dd>
-        <dt>主要语言</dt>
-        <dd>TypeScript</dd>
-        <dt>热度信号</dt>
-        <dd>GitHub Trending，今日约 +695 stars。</dd>
-        <dt>相关性</dt>
-        <dd>插件机制是 agent 可扩展性的关键组成部分，这类项目决定了 AI 编程助手能否连接更多真实工作流。</dd>
-      </dl>
-    </article>
+      <article data-repo-url="https://github.com/sst/opencode">
+        <div class="rank">热度排序 #6</div>
+        <h2>opencode</h2>
+        <p class="description">终端优先的 AI Coding Agent，强调本地开发流、命令执行和仓库内联协作。</p>
+        <dl>
+          <dt>仓库链接</dt>
+          <dd><a href="https://github.com/sst/opencode">https://github.com/sst/opencode</a></dd>
+          <dt>功能 / 用例</dt>
+          <dd>适合在终端中直接让模型读取代码、修改文件、执行命令并完成开发工作流。</dd>
+          <dt>主要语言</dt>
+          <dd>Go</dd>
+          <dt>热度信号</dt>
+          <dd>OSS Insight AI 榜单第 15 名，约 16.6k Stars，近 28 天新增约 8.1k Stars，是本期增速最强项目之一。</dd>
+          <dt>与 AI Agent / AI 编程的相关性</dt>
+          <dd>它聚焦“终端中的编码代理”，高度贴合当前 AI 编程工具从聊天界面向执行界面迁移的趋势。</dd>
+        </dl>
+      </article>
 
-    <article data-repo-url="https://github.com/Chachamaru127/claude-code-harness">
-      <h2>7. claude-code-harness</h2>
-      <p class="description">一个用于测试和编排 Claude Code 行为的轻量级 harness，便于稳定复现 agent 任务与评估结果。</p>
-      <dl>
-        <dt>项目链接</dt>
-        <dd><a href="https://github.com/Chachamaru127/claude-code-harness">https://github.com/Chachamaru127/claude-code-harness</a></dd>
-        <dt>功能 / 用例</dt>
-        <dd>适合做 agent 基准测试、工作流回放、实验对比和自动化验证。</dd>
-        <dt>主要语言</dt>
-        <dd>Python</dd>
-        <dt>热度信号</dt>
-        <dd>GitHub Trending，今日约 +87 stars。</dd>
-        <dt>相关性</dt>
-        <dd>随着 AI 编程工具进入工程团队，围绕 agent 可测试性、可重复性和评估的工具链会持续升温。</dd>
-      </dl>
-    </article>
+      <article data-repo-url="https://github.com/google-gemini/gemini-cli">
+        <div class="rank">热度排序 #7</div>
+        <h2>gemini-cli</h2>
+        <p class="description">Google 开源的终端 AI Agent，把 Gemini 能力直接带入代码库和 shell 工作流。</p>
+        <dl>
+          <dt>仓库链接</dt>
+          <dd><a href="https://github.com/google-gemini/gemini-cli">https://github.com/google-gemini/gemini-cli</a></dd>
+          <dt>功能 / 用例</dt>
+          <dd>可用于终端问答、代码修改、命令调用和本地工程分析，适合开发者日常 AI 辅助编程。</dd>
+          <dt>主要语言</dt>
+          <dd>TypeScript</dd>
+          <dt>热度信号</dt>
+          <dd>OSS Insight AI 榜单第 16 名，约 61.4k Stars，近 28 天新增约 2.3k Stars。</dd>
+          <dt>与 AI Agent / AI 编程的相关性</dt>
+          <dd>它代表大模型厂商把原生代码代理产品开源化的趋势，对终端式 AI 编程体验有直接参考价值。</dd>
+        </dl>
+      </article>
 
-    <article data-repo-url="https://github.com/google-gemini/gemini-cli">
-      <h2>8. gemini-cli</h2>
-      <p class="description">Google 官方的开源 Gemini 命令行 AI agent，可用于代码生成、仓库操作、研究和终端自动化。</p>
-      <dl>
-        <dt>项目链接</dt>
-        <dd><a href="https://github.com/google-gemini/gemini-cli">https://github.com/google-gemini/gemini-cli</a></dd>
-        <dt>功能 / 用例</dt>
-        <dd>提供终端中的多步任务执行、代码修改、文档处理与开发协作能力，是 AI 编程 agent 的代表性产品。</dd>
-        <dt>主要语言</dt>
-        <dd>TypeScript</dd>
-        <dt>热度信号</dt>
-        <dd>GitHub Topics: ai-agents，Most stars 约 105k。</dd>
-        <dt>相关性</dt>
-        <dd>它是当前开源 AI 编程 agent 赛道的头部项目之一，反映了 CLI agent 正在成为开发者主流入口。</dd>
-      </dl>
-    </article>
+      <article data-repo-url="https://github.com/cline/cline">
+        <div class="rank">热度排序 #8</div>
+        <h2>Cline</h2>
+        <p class="description">IDE 内自治编码代理，支持读写文件、执行命令、调用浏览器并与开发者协作完成任务。</p>
+        <dl>
+          <dt>仓库链接</dt>
+          <dd><a href="https://github.com/cline/cline">https://github.com/cline/cline</a></dd>
+          <dt>功能 / 用例</dt>
+          <dd>适合在 VS Code 等开发环境中以代理模式处理重构、修复、调试和多文件代码生成任务。</dd>
+          <dt>主要语言</dt>
+          <dd>TypeScript</dd>
+          <dt>热度信号</dt>
+          <dd>OSS Insight AI 榜单第 17 名，约 47.5k Stars，近 28 天新增约 5.1k Stars。</dd>
+          <dt>与 AI Agent / AI 编程的相关性</dt>
+          <dd>它是 IDE 原生编码代理赛道的头部开源项目，直接体现“可执行、可操作”的 AI 编程范式。</dd>
+        </dl>
+      </article>
 
-    <article data-repo-url="https://github.com/daytonaio/daytona">
-      <h2>9. daytona</h2>
-      <p class="description">一个为 AI agents 提供安全、可隔离开发运行时与工作空间基础设施的平台。</p>
-      <dl>
-        <dt>项目链接</dt>
-        <dd><a href="https://github.com/daytonaio/daytona">https://github.com/daytonaio/daytona</a></dd>
-        <dt>功能 / 用例</dt>
-        <dd>用于给 agent 动态分配开发环境、隔离执行代码、连接仓库和运行自动化任务。</dd>
-        <dt>主要语言</dt>
-        <dd>Go</dd>
-        <dt>热度信号</dt>
-        <dd>GitHub Topics: ai-agents，Most stars 约 72.5k。</dd>
-        <dt>相关性</dt>
-        <dd>AI 编程 agent 最终需要可控执行环境，Daytona 正是这类“agent runtime infrastructure”项目的代表。</dd>
-      </dl>
-    </article>
+      <article data-repo-url="https://github.com/microsoft/autogen">
+        <div class="rank">热度排序 #9</div>
+        <h2>AutoGen</h2>
+        <p class="description">微软推出的 Agentic AI 编程框架，用于定义、组合和运行多代理工作流。</p>
+        <dl>
+          <dt>仓库链接</dt>
+          <dd><a href="https://github.com/microsoft/autogen">https://github.com/microsoft/autogen</a></dd>
+          <dt>功能 / 用例</dt>
+          <dd>适合构建多 Agent 对话、任务分解、工具调用和可观测的代理执行链路。</dd>
+          <dt>主要语言</dt>
+          <dd>Python</dd>
+          <dt>热度信号</dt>
+          <dd>OSS Insight AI 榜单第 18 名，约 49.9k Stars，近 28 天新增约 3.8k Stars。</dd>
+          <dt>与 AI Agent / AI 编程的相关性</dt>
+          <dd>AutoGen 是企业与研究社区常用的多代理框架，对构建可组合代理系统具有持续影响力。</dd>
+        </dl>
+      </article>
 
-    <article data-repo-url="https://github.com/bytedance/deer-flow">
-      <h2>10. deer-flow</h2>
-      <p class="description">字节跳动开源的深度研究与多 agent 协同框架，强调自动规划、资料检索与结果汇总。</p>
-      <dl>
-        <dt>项目链接</dt>
-        <dd><a href="https://github.com/bytedance/deer-flow">https://github.com/bytedance/deer-flow</a></dd>
-        <dt>功能 / 用例</dt>
-        <dd>适合构建研究型 agent、信息整合流程和需要多角色协作的复杂任务系统。</dd>
-        <dt>主要语言</dt>
-        <dd>Python</dd>
-        <dt>热度信号</dt>
-        <dd>GitHub Topics: ai-agents，Most stars 约 69.8k。</dd>
-        <dt>相关性</dt>
-        <dd>虽然更偏研究型 agent，但其多 agent 编排能力与 AI 编程自动化的任务拆解模式高度相通。</dd>
-      </dl>
-    </article>
-  </section>
+      <article data-repo-url="https://github.com/openai/codex">
+        <div class="rank">热度排序 #10</div>
+        <h2>OpenAI Codex</h2>
+        <p class="description">轻量级终端编码代理，聚焦在本地代码库中执行分析、修改与自动化开发任务。</p>
+        <dl>
+          <dt>仓库链接</dt>
+          <dd><a href="https://github.com/openai/codex">https://github.com/openai/codex</a></dd>
+          <dt>功能 / 用例</dt>
+          <dd>适合终端内代码审阅、修改实现、运行校验和与工程仓库直接协作。</dd>
+          <dt>主要语言</dt>
+          <dd>Rust</dd>
+          <dt>热度信号</dt>
+          <dd>OSS Insight AI 榜单第 20 名，约 40.9k Stars，近 28 天新增约 6.2k Stars。</dd>
+          <dt>与 AI Agent / AI 编程的相关性</dt>
+          <dd>它代表“本地可执行编码代理”的主流产品形态，对终端式 AI 编程工具链具有很强参考价值。</dd>
+        </dl>
+      </article>
+    </section>
 
-  <footer>
-    数据来源：GitHub Trending 与 GitHub Topics（ai-agents 等发现页）公开展示信息。报告日期按 Asia/Shanghai 记为 2026-05-28。
-  </footer>
-</main>
+    <footer>
+      <p>说明：本报告按面向 AI Agent / AI 编程的相关性从 OSS Insight AI Trending 总榜中筛出 10 个项目，并按其榜单热度顺序排列；Stars 与 28 天增量为抓取时的公开榜单近似值。</p>
+    </footer>
+  </main>
 </body>
 </html>
